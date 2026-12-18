@@ -1,17 +1,6 @@
 <p align="center"><img width="256" alt="" src="https://user-images.githubusercontent.com/14220138/117668177-36a5a180-b195-11eb-970d-2ade16c8ef48.png"></p>
 <p align="center">
  <img alt="License: BSL-1.0" src="https://img.shields.io/github/license/mvoloskov/hazmat?color=brightgreen">
- <a href="https://www.buymeacoffee.com/mvoloskov"><img alt="Sponsor this project" src="https://img.shields.io/badge/-sponsor-ffdd00?logo=buy-me-a-coffee&logoColor=black"></a>
- <a href="https://www.floydimus.prismo.net/Floydimus/hazmat"><img src="https://img.shields.io/badge/-Website-ffffff"></a>
- <a href="https://github.io/mvoloskov"><img alt="My github" src="https://img.shields.io/github/followers/mvoloskov?style=social"></a>
- <a href="https://twitter.com/intent/user?screen_name=mvoloskov"><img alt="My twitter" src="https://img.shields.io/twitter/follow/mvoloskov?style=social"></a>
- <a href="https://www.reddit.com/user/uyouthe"><img alt="My reddit" src="https://img.shields.io/reddit/user-karma/combined/uyouthe?style=social"></a>
-</p>
-
-<p align="center">
- <a href="https://github.com/mvoloskov/hazmat/releases/"><img src="https://img.shields.io/github/v/release/mvoloskov/hazmat?color=brightgreen&amp;label=Download%20from%20GitHub&amp;logo=github&amp;sort=semver" alt="GitHub"></a>
- <a href="https://addons.mozilla.org/en-US/firefox/addon/hazmat"><img src="https://img.shields.io/amo/v/hazmat?color=orange&amp;logo=firefox" alt="Mozilla Add-on"></a>
- <a href="https://chrome.google.com/webstore/detail/hazmat/nhpckifafnnkgkoecinonhlongfclakm"><img src="https://img.shields.io/chrome-web-store/v/nhpckifafnnkgkoecinonhlongfclakm?logo=google-chrome&amp;style=social" alt="Chrome Web Store"></a>
 </p>
 
 # 🥽 Hazmat 
