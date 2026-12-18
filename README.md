@@ -1,6 +1,18 @@
 <p align="center"><img width="256" alt="" src="https://user-images.githubusercontent.com/14220138/117668177-36a5a180-b195-11eb-970d-2ade16c8ef48.png"></p>
-<p align="center">
- <img alt="License: BSL-1.0" src="https://img.shields.io/github/license/mvoloskov/hazmat?color=brightgreen">
+
+<a href="https://github.com/Floydimus02/Hazmat#manual-installation"><img src="https://img.shields.io/badge/Install-Load%20unpacked%20%E2%86%92-7FD8BE?style=flat" alt="Install: load unpacked"></a><br>
+It hides the subreddits you never want to see again.
+
+<p>
+  <a href="https://github.com/Floydimus02/Hazmat/stargazers"><img src="https://img.shields.io/github/stars/Floydimus02/Hazmat?style=social" alt="GitHub stars"></a>
+  <a href="https://github.com/Floydimus02/Hazmat/forks"><img src="https://img.shields.io/github/forks/Floydimus02/Hazmat?style=social" alt="GitHub forks"></a>
+</p>
+
+<p>
+  <a href="https://github.com/Floydimus02/Hazmat/commits/main"><img src="https://img.shields.io/github/last-commit/Floydimus02/Hazmat?label=Updated&color=7FD8BE" alt="Last updated"></a>
+  <a href="https://github.com/Floydimus02/Hazmat#features"><img src="https://img.shields.io/badge/Browser-Chrome%20%7C%20Firefox-A0C4FF" alt="Browser: Chrome and Firefox"></a>
+  <a href="https://www.boost.org/LICENSE_1_0.txt"><img src="https://img.shields.io/badge/Licence-BSL--1.0-FDFFB6" alt="Licence: BSL-1.0"></a>
+  <a href="https://github.com/Floydimus02/Hazmat"><img src="https://img.shields.io/badge/Free-Open%20source-FFADAD" alt="Free and open source"></a>
 </p>
 
 # 🥽 Hazmat 
