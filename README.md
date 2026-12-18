@@ -1,89 +1,147 @@
-<p align="center"><img width="256" alt="" src="https://user-images.githubusercontent.com/14220138/117668177-36a5a180-b195-11eb-970d-2ade16c8ef48.png"></p>
+<p align="center"><img width="256" alt="Hazmat goggles" src="https://user-images.githubusercontent.com/14220138/117668177-36a5a180-b195-11eb-970d-2ade16c8ef48.png"></p>
 
-<a href="https://github.com/Floydimus02/Hazmat#manual-installation"><img src="https://img.shields.io/badge/Install-Load%20unpacked%20%E2%86%92-7FD8BE?style=flat" alt="Install: load unpacked"></a><br>
-It hides the subreddits you never want to see again.
-
-<p>
+<p align="left">
+  <a href="https://github.com/Floydimus02/Hazmat#get-started"><img src="https://img.shields.io/badge/Install-Load%20unpacked%20%E2%86%92-7FD8BE?style=flat" alt="Install: load unpacked"></a>
   <a href="https://github.com/Floydimus02/Hazmat/stargazers"><img src="https://img.shields.io/github/stars/Floydimus02/Hazmat?style=social" alt="GitHub stars"></a>
   <a href="https://github.com/Floydimus02/Hazmat/forks"><img src="https://img.shields.io/github/forks/Floydimus02/Hazmat?style=social" alt="GitHub forks"></a>
 </p>
 
-<p>
+<p align="left">
+  <a href="https://github.com/Floydimus02/Hazmat/blob/main/manifest.json"><img src="https://img.shields.io/github/manifest-json/v/Floydimus02/Hazmat?label=Version&color=7FD8BE" alt="Version"></a>
   <a href="https://github.com/Floydimus02/Hazmat/commits/main"><img src="https://img.shields.io/github/last-commit/Floydimus02/Hazmat?label=Updated&color=7FD8BE" alt="Last updated"></a>
-  <a href="https://github.com/Floydimus02/Hazmat#features"><img src="https://img.shields.io/badge/Browser-Chrome%20%7C%20Firefox-A0C4FF" alt="Browser: Chrome and Firefox"></a>
+  <a href="https://github.com/Floydimus02/Hazmat#get-started"><img src="https://img.shields.io/badge/Browser-Chrome%20%7C%20Firefox-A0C4FF" alt="Browser: Chrome and Firefox"></a>
+  <a href="https://github.com/Floydimus02/Hazmat#i-stay-yours"><img src="https://img.shields.io/badge/Private-No%20server%2C%20no%20tracker-CAFFBF" alt="Private: no server, no tracker"></a>
   <a href="https://www.boost.org/LICENSE_1_0.txt"><img src="https://img.shields.io/badge/Licence-BSL--1.0-FDFFB6" alt="Licence: BSL-1.0"></a>
   <a href="https://github.com/Floydimus02/Hazmat"><img src="https://img.shields.io/badge/Free-Open%20source-FFADAD" alt="Free and open source"></a>
 </p>
 
-# 🥽 Hazmat 
+<p align="left">It hides the subreddits you never want to see again.</p>
+
+## We think what we consume
+
 `We are what we eat.`
 
-With ever evolving digital generation, the above phrase has evolved into: `We think based on what we consume.` Our thought process has huge impact on how we lead our lives. A good one only fuels growth.
+Online, the phrase has a sequel: `We think based on what we consume.`
 
+A tap brings an endless feed. Not all of it is accurate. Not all of it is useful. Not all of it is good for you.
 
-There is an overwhelming amount of information available for consumption at the tap of a button. Not all of it is accurate, useful, or healthy for our minds.
+Reddit holds some of the best of the internet, and some of the worst. On a bad day, [r/Popular](https://www.reddit.com/r/popular) can pull you down a spiral you never chose.
 
+Choose what you read, and you choose a large part of your mood.
 
-When we are conscious about what we read, listen to, watch, or interact with on internet, we can significantly control our moods and minds at large. Positive & uplifting content and interactions create a psychological environment for our mental well being.
+## I'm Hazmat.
 
+I sit in your browser and watch your Reddit feed. Name a subreddit once and I remove its posts before you see them. Every time. On every page.
 
-Reddit, one of the largest social platforms, is a hive of good as well as bad content. With growing toxicity on the Internet and these difficult times, it is quite easy to spiral downwards questioning your own existence.
+You keep the good vibes. I take out the rest.
 
+<p align="left">
+  <img src="https://user-images.githubusercontent.com/14220138/117666908-dd893e00-b193-11eb-922d-a3073c17a8f3.gif" alt="Hazmat hiding banned subreddits from the Reddit feed">
+</p>
 
-How about filtering the unwanted communities from [r/Popular](https://www.reddit.com/r/popular) and only experiencing good vibes?
+## Everything I do
 
+| Element | What you get |
+|---|---|
+| Ban list | Add any subreddit by name, with or without `r/`. Remove it with one click |
+| Feed filter | Posts from a banned subreddit disappear from your feed, including posts that load as you scroll |
+| Sync | Your list syncs through your Google or Firefox account across your devices |
+| Popup | Add or remove a subreddit from the toolbar without leaving the page |
+| Options page | The full list, plus import and export |
+| Import | Load a `.txt` file, one subreddit per line. It replaces your current list after you confirm |
+| Export | Save your list as a dated `.txt` file |
+| Theme | Light or dark, following your system setting |
 
-With Hazmat, you can now block all the unwanted sub Reddits from the front page and focus on what you desire the most. Just add a sub to the list and never see it again. Give it a try and do let us know how your Reddit experience was influenced.
+<p align="left">
+  <img width="688" alt="Hazmat options page, light theme" src="https://user-images.githubusercontent.com/14220138/117667223-36f16d00-b194-11eb-922d-a3073c17a8f3.png">
+</p>
 
+<p align="left">
+  <img width="688" alt="Hazmat options page, dark theme" src="https://user-images.githubusercontent.com/14220138/117667251-3ce74e00-b194-11eb-9993-434fe9c99a78.png">
+</p>
 
-P.S.: To understand how digital consumption affects us, watch [The Social Dilemma](https://www.google.com/url?q=https%3A%2F%2Fwww.netflix.com%2Fin%2Ftitle%2F81254224&sa=D&sntz=1&usg=AFQjCNHT6d88NsPBBegEKGz44Bblwxpc_A).
+## I stay yours
 
-![ui](https://user-images.githubusercontent.com/14220138/117666908-dd893e00-b193-11eb-922d-a3073c17a8f3.gif)
+- **One permission.** I ask only for `storage`, to keep your list.
+- **Reddit only.** My page script runs on `reddit.com` and nowhere else.
+- **No server, no tracker.** Your list lives in your browser's own sync storage. Nothing is sent to me or anyone else.
+- **Readable in an afternoon.** Plain JavaScript, no build step, no frameworks.
 
-## How it works
-Just declare a list of subreddits you don't like and they will be hidden from your feed.
+## Get started
+
+**Google Chrome and Chromium-based browsers** (Chrome 68 and later)
+
+1. ⬇️ Click **Code → Download ZIP**.
+
+   ![Download the ZIP](https://user-images.githubusercontent.com/14220138/117636725-a2294800-b170-11eb-808b-dbbe280b09ae.gif)
+
+2. 📦 Unpack the ZIP archive.
+3. 🧩 Open `chrome://extensions`.
+4. 🧑‍💻 Turn on **Developer mode** (top right).
+
+   ![Turn on developer mode](https://user-images.githubusercontent.com/14220138/117636869-c422ca80-b170-11eb-96a0-db2a85b0e591.gif)
+
+5. 👆 Click **Load unpacked** (top left).
+
+   ![Load unpacked](https://user-images.githubusercontent.com/14220138/117636910-cd139c00-b170-11eb-9bc6-4a48621b9076.gif)
+
+6. 🔍 Choose the folder you unpacked.
+7. 🥰 Done. Hazmat appears among your extensions. Manage your banned subreddits from its options.
+
+**Firefox**
+
+1. Download or clone this repository.
+2. Open `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on…** and choose `manifest.json`.
+
+Firefox removes a temporary add-on when it restarts.
+
+**What's inside**
+
+```
+Hazmat/
+├── manifest.json            Extension definition (Manifest V2, Chrome and Firefox)
+├── package.json             Package details and the review build script
+├── src/
+│   ├── app.js               Finds posts from banned subreddits in the feed and removes them
+│   ├── awsm.css             Base stylesheet
+│   ├── assets/              Toolbar and extension icons
+│   └── options/
+│       ├── popup.html       The toolbar popup
+│       ├── options.html     The full options page, with import and export
+│       ├── options.js       Adds, removes, imports and exports the list
+│       ├── style.css        Options and popup styles
+│       └── *.woff2          IBM Plex Sans
+└── LICENSE
+```
+
+## Day to day
+
+| To | Do |
+|---|---|
+| Ban a subreddit | Click the Hazmat icon, type its name and press **Add** |
+| Unban a subreddit | Click **Delete** beside it |
+| Back up your list | Options, **↓ Export** |
+| Restore or share a list | Options, **↑ Import**, then choose a `.txt` file |
+| Use it on another device | Sign in to the same Google or Firefox account. Your list follows |
 
 ## As seen on
 
 - [Reddit: My friend and I built this extension to filter sub from r/Popular](https://www.reddit.com/r/FirefoxAddons/comments/ncvy6q/my_friend_and_i_built_this_extension_to_filter/)
 
-## Features
+P.S. To see how digital consumption shapes us, watch [The Social Dilemma](https://www.netflix.com/in/title/81254224).
 
-- 🧤 Supports Google Chrome, Chromium and other Chromium-based browsers as well as Firefox
-- 💫 Your list of banned subreddits **syncs with your Google or Firefox account across your devices**
-- 🌓 Extension color scheme respects your system settings
-- 📦 Import and export your personal subreddit blacklist
+## Credits
 
-<img width="688" alt="" src="https://user-images.githubusercontent.com/14220138/117667223-36f16d00-b194-11eb-922a-1e882bee0ab3.png">
+| Role | Credit |
+|---|---|
+| Core programming | [textpain](https://github.com/textpain/) 🇦🇲 |
+| Original idea | [Floydimus](https://www.prismo.net/) |
+| Logo | [Ski goggles](https://icons8.com/icons/set/ski-goggles) icon by [Icons8](https://icons8.com) |
+| Typeface | [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) |
 
-<img width="688" alt="" src="https://user-images.githubusercontent.com/14220138/117667251-3ce74e00-b194-11eb-9993-434fe9c99a78.png">
+## Licence
 
-## Manual installation
+[![Licence: BSL-1.0](https://img.shields.io/badge/Licence-BSL--1.0-FDFFB6)](https://www.boost.org/LICENSE_1_0.txt)
 
-### Google Chrome (Chromium)
-
-1. ⬇️ Click on "Code" → "Download ZIP"
-
-![download](https://user-images.githubusercontent.com/14220138/117636725-a2294800-b170-11eb-808b-dbbe280b09ae.gif)
-
-2. 📦 Unpack the ZIP archive
-
-3. 🧩 Go to `chrome://extensions`
- 
-4. 🧑‍💻 Enable Developer mode (top right corner of the screen)
-
-![devmode](https://user-images.githubusercontent.com/14220138/117636869-c422ca80-b170-11eb-96a0-db2a85b0e591.gif)
-
-5. 👆 Click on "Load unpacked" (top left corner of the screen)
-
-![load](https://user-images.githubusercontent.com/14220138/117636910-cd139c00-b170-11eb-9bc6-4a48621b9076.gif)
-
-6. 🔍 Locate the folder you unpacked an archive to
-
-7. 🥰 Done! Hazmat should appear among extensions and you can now manage banned subreddits via the options menu.
-
-## Mentions
-
-- Original idea by [@Floydimus](https://www.prismo.net/)
-- [Logo](https://icons8.com/icons/set/ski-goggles) icon by [Icons8](https://icons8.com)
-- Typeface is [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans)  
+Hazmat is free software under the [Boost Software License 1.0](https://www.boost.org/LICENSE_1_0.txt). You may use, copy, modify and distribute it, for any purpose, free of charge. Copies of the source must keep the licence text. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.
