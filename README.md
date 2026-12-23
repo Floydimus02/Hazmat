@@ -1,29 +1,28 @@
 <p align="center"><img width="256" alt="Hazmat goggles" src="https://user-images.githubusercontent.com/14220138/117668177-36a5a180-b195-11eb-970d-2ade16c8ef48.png"></p>
 
-<p align="left">
-  <a href="https://github.com/Floydimus02/Hazmat#get-started"><img src="https://img.shields.io/badge/Install-Load%20unpacked%20%E2%86%92-7FD8BE?style=flat" alt="Install: load unpacked"></a>
+# Hazmat
+
+A browser extension that hides the subreddits you never want to see again.
+
+<a href="https://github.com/Floydimus02/Hazmat#get-started"><img src="https://img.shields.io/badge/Get%20started-Install%20Hazmat%20%E2%86%92-7FD8BE?style=flat" alt="Get started: install Hazmat"></a>
+
+<p>
   <a href="https://github.com/Floydimus02/Hazmat/stargazers"><img src="https://img.shields.io/github/stars/Floydimus02/Hazmat?style=social" alt="GitHub stars"></a>
   <a href="https://github.com/Floydimus02/Hazmat/forks"><img src="https://img.shields.io/github/forks/Floydimus02/Hazmat?style=social" alt="GitHub forks"></a>
 </p>
 
-<p align="left">
-  <a href="https://github.com/Floydimus02/Hazmat/blob/main/manifest.json"><img src="https://img.shields.io/github/manifest-json/v/Floydimus02/Hazmat?label=Version&color=7FD8BE" alt="Version"></a>
-  <a href="https://github.com/Floydimus02/Hazmat/commits/main"><img src="https://img.shields.io/github/last-commit/Floydimus02/Hazmat?label=Updated&color=7FD8BE" alt="Last updated"></a>
-  <a href="https://github.com/Floydimus02/Hazmat#get-started"><img src="https://img.shields.io/badge/Browser-Chrome%20%7C%20Firefox-A0C4FF" alt="Browser: Chrome and Firefox"></a>
-  <a href="https://github.com/Floydimus02/Hazmat#i-stay-yours"><img src="https://img.shields.io/badge/Private-No%20server%2C%20no%20tracker-CAFFBF" alt="Private: no server, no tracker"></a>
-  <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/Licence-AGPL--3.0-FDFFB6" alt="Licence: AGPL-3.0"></a>
-  <a href="https://github.com/Floydimus02/Hazmat"><img src="https://img.shields.io/badge/Free-Open%20source-FFADAD" alt="Free and open source"></a>
+<p>
+  <a href="https://github.com/Floydimus02/Hazmat#status"><img src="https://img.shields.io/badge/Status-Needs%20an%20update-BDB2FF" alt="Status: Needs an update"></a>
+  <a href="https://github.com/Floydimus02/Hazmat#i-stay-yours"><img src="https://img.shields.io/badge/Private-No%20server%2C%20no%20tracker-FFC6FF" alt="Private: no server, no tracker"></a>
+  <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/Licence-AGPL--3.0-9BF6FF" alt="Licence: AGPL-3.0"></a>
+  <a href="https://github.com/Floydimus02/Hazmat"><img src="https://img.shields.io/badge/Free-Open%20source-CAFFBF" alt="Free and open source"></a>
 </p>
 
-<p align="left">It hides the subreddits you never want to see again.</p>
+## You are what you scroll
 
-## We think what we consume
+We are what we eat. Online, we think what we consume.
 
-`We are what we eat.`
-
-Online, the phrase has a sequel: `We think based on what we consume.`
-
-A tap brings an endless feed. Not all of it is accurate. Not all of it is useful. Not all of it is good for you.
+One tap brings an endless feed. Not all of it is accurate, or useful, or good for you.
 
 Reddit holds some of the best of the internet, and some of the worst. On a bad day, [r/Popular](https://www.reddit.com/r/popular) can pull you down a spiral you never chose.
 
@@ -31,7 +30,7 @@ Choose what you read, and you choose a large part of your mood.
 
 ## I'm Hazmat.
 
-I sit in your browser and watch your Reddit feed. Name a subreddit once and I remove its posts before you see them. Every time. On every page.
+I sit in your browser and watch your Reddit feed. Name a subreddit once, and I take its posts out as they load.
 
 You keep the good vibes. I take out the rest.
 
@@ -44,7 +43,7 @@ You keep the good vibes. I take out the rest.
 | Element | What you get |
 |---|---|
 | Ban list | Add any subreddit by name, with or without `r/`. Remove it with one click |
-| Feed filter | Posts from a banned subreddit disappear from your feed, including posts that load as you scroll |
+| Feed filter | Posts from a banned subreddit disappear, including those that load as you scroll |
 | Sync | Your list syncs through your Google or Firefox account across your devices |
 | Popup | Add or remove a subreddit from the toolbar without leaving the page |
 | Options page | The full list, plus import and export |
@@ -53,7 +52,7 @@ You keep the good vibes. I take out the rest.
 | Theme | Light or dark, following your system setting |
 
 <p align="left">
-  <img width="688" alt="Hazmat options page, light theme" src="https://user-images.githubusercontent.com/14220138/117667223-36f16d00-b194-11eb-922d-a3073c17a8f3.png">
+  <img width="688" alt="Hazmat options page, light theme" src="https://user-images.githubusercontent.com/14220138/117667223-36f16d00-b194-11eb-922a-1e882bee0ab3.png">
 </p>
 
 <p align="left">
@@ -67,34 +66,48 @@ You keep the good vibes. I take out the rest.
 - **No server, no tracker.** Your list lives in your browser's own sync storage. Nothing is sent to me or anyone else.
 - **Readable in an afternoon.** Plain JavaScript, no build step, no frameworks.
 
+## Status
+
+My code dates from 2021. Two things have changed since:
+
+- **Reddit has a new design.** I look for posts the way Reddit laid them out in 2021. I haven't been updated for today's layout, so I may not find anything to hide.
+- **Chrome has dropped my format.** I'm a Manifest V2 extension, and [Chrome 139 and later](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline) don't run those. Firefox still does.
+
+To bring me up to date, start with the two selectors at the top of `src/app.js`, then move `manifest.json` to Manifest V3. Contributions are welcome.
+
 ## Get started
-
-**Google Chrome and Chromium-based browsers** (Chrome 68 and later)
-
-1. ⬇️ Click **Code → Download ZIP**.
-
-   ![Download the ZIP](https://user-images.githubusercontent.com/14220138/117636725-a2294800-b170-11eb-808b-dbbe280b09ae.gif)
-
-2. 📦 Unpack the ZIP archive.
-3. 🧩 Open `chrome://extensions`.
-4. 🧑‍💻 Turn on **Developer mode** (top right).
-
-   ![Turn on developer mode](https://user-images.githubusercontent.com/14220138/117636869-c422ca80-b170-11eb-96a0-db2a85b0e591.gif)
-
-5. 👆 Click **Load unpacked** (top left).
-
-   ![Load unpacked](https://user-images.githubusercontent.com/14220138/117636910-cd139c00-b170-11eb-9bc6-4a48621b9076.gif)
-
-6. 🔍 Choose the folder you unpacked.
-7. 🥰 Done. Hazmat appears among your extensions. Manage your banned subreddits from its options.
 
 **Firefox**
 
-1. Download or clone this repository.
+1. Click **Code → Download ZIP** on this page and unpack it.
 2. Open `about:debugging#/runtime/this-firefox`.
 3. Click **Load Temporary Add-on…** and choose `manifest.json`.
 
 Firefox removes a temporary add-on when it restarts.
+
+**Chrome and Chromium-based browsers** (versions 85 to 138)
+
+1. Click **Code → Download ZIP** on this page.
+2. Unpack the ZIP file.
+3. Open `chrome://extensions`.
+4. Turn on **Developer mode** (top right).
+5. Click **Load unpacked** (top left) and choose the folder you unpacked.
+
+<details>
+<summary><b>See the Chrome steps</b></summary>
+
+Download the ZIP:
+
+![Download the ZIP](https://user-images.githubusercontent.com/14220138/117636725-a2294800-b170-11eb-808b-dbbe280b09ae.gif)
+
+Turn on Developer mode:
+
+![Turn on developer mode](https://user-images.githubusercontent.com/14220138/117636869-c422ca80-b170-11eb-96a0-db2a85b0e591.gif)
+
+Load the folder:
+
+![Load unpacked](https://user-images.githubusercontent.com/14220138/117636910-cd139c00-b170-11eb-9bc6-4a48621b9076.gif)
+</details>
 
 **What's inside**
 
