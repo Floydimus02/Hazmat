@@ -169,3 +169,9 @@ input:focus {
 [hidden] {
   display: none !important;
 }
+
+.credit {
+  margin: 16px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
