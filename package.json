@@ -15,7 +15,7 @@
     "reddit"
   ],
   "author": "Miloslav Voloskov",
-  "license": "BSL-1.0",
+  "license": "AGPL-3.0-only",
   "bugs": {
     "url": "https://github.com/mvoloskov/hazmat/issues"
   },

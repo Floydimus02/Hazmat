@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2021 to 2026 Miloslav Voloskov (textpain) and Floydimus. Credit term: see NOTICE.md
+
 const bannedWordsContainer = document.getElementById('words')
 const newWordInput = document.getElementById('new-word')
 const newWordForm = document.getElementById('new-word-form')
