@@ -11,7 +11,7 @@
   <a href="https://github.com/Floydimus02/Hazmat/commits/main"><img src="https://img.shields.io/github/last-commit/Floydimus02/Hazmat?label=Updated&color=7FD8BE" alt="Last updated"></a>
   <a href="https://github.com/Floydimus02/Hazmat#get-started"><img src="https://img.shields.io/badge/Browser-Chrome%20%7C%20Firefox-A0C4FF" alt="Browser: Chrome and Firefox"></a>
   <a href="https://github.com/Floydimus02/Hazmat#i-stay-yours"><img src="https://img.shields.io/badge/Private-No%20server%2C%20no%20tracker-CAFFBF" alt="Private: no server, no tracker"></a>
-  <a href="https://www.boost.org/LICENSE_1_0.txt"><img src="https://img.shields.io/badge/Licence-BSL--1.0-FDFFB6" alt="Licence: BSL-1.0"></a>
+  <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/Licence-AGPL--3.0-FDFFB6" alt="Licence: AGPL-3.0"></a>
   <a href="https://github.com/Floydimus02/Hazmat"><img src="https://img.shields.io/badge/Free-Open%20source-FFADAD" alt="Free and open source"></a>
 </p>
 
@@ -112,6 +112,8 @@ Hazmat/
 │       ├── options.js       Adds, removes, imports and exports the list
 │       ├── style.css        Options and popup styles
 │       └── *.woff2          IBM Plex Sans
+├── LICENSES/                Licences of the third-party parts, and the earlier licence
+├── NOTICE.md                Who made it, how to credit it and what is covered
 └── LICENSE
 ```
 
@@ -133,15 +135,37 @@ P.S. To see how digital consumption shapes us, watch [The Social Dilemma](https:
 
 ## Credits
 
-| Role | Credit |
-|---|---|
-| Core programming | [textpain](https://github.com/textpain/) 🇦🇲 |
-| Original idea | [Floydimus](https://www.prismo.net/) |
-| Logo | [Ski goggles](https://icons8.com/icons/set/ski-goggles) icon by [Icons8](https://icons8.com) |
-| Typeface | [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) |
+### People
+
+| Who | What they did | Licence of their work |
+|---|---|---|
+| [Miloslav Voloskov (textpain)](https://github.com/textpain/) | Core programming | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+| [Floydimus](https://www.prismo.net/) | Original idea, this page and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+
+### Built with
+
+| What | Made by | Licence |
+|---|---|---|
+| [Ski goggles icon](https://icons8.com/icons/set/ski-goggles) | [Icons8](https://icons8.com) | [Icons8 licence](https://icons8.com/license), free with a link |
+| [IBM Plex Sans](https://github.com/IBM/plex) | IBM | [SIL Open Font License 1.1](https://openfontlicense.org) |
+| [awsm.css](https://igoradamenko.github.io/awsm.css/) | Igor Adamenko, changed by Miloslav Voloskov | [MIT](https://opensource.org/license/mit) |
 
 ## Licence
 
-[![Licence: BSL-1.0](https://img.shields.io/badge/Licence-BSL--1.0-FDFFB6)](https://www.boost.org/LICENSE_1_0.txt)
+[![Licence: AGPL-3.0](https://img.shields.io/badge/Licence-AGPL--3.0-9BF6FF)](https://www.gnu.org/licenses/agpl-3.0.html)
 
-Hazmat is free software under the [Boost Software License 1.0](https://www.boost.org/LICENSE_1_0.txt). You may use, copy, modify and distribute it, for any purpose, free of charge. Copies of the source must keep the licence text. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.
+Copyright (C) 2021 to 2026 [Miloslav Voloskov (textpain)](https://github.com/textpain/) and [Floydimus](https://www.prismo.net/).
+
+**You can** use, study, change, share and sell Hazmat.
+
+**You must**, if you share it or host a modified version for others:
+
+- offer the full source under the same licence
+- keep the credit to Miloslav Voloskov (textpain) and Floydimus in the code and the app
+- say what you changed
+
+**Third-party parts** keep their own licences, listed under [Credits](#credits).
+
+**Contributions** are welcome, and are accepted under the same licence.
+
+**No warranty.** See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for the full terms.
