@@ -153,7 +153,7 @@ P.S. To see how digital consumption shapes us, watch [The Social Dilemma](https:
 | Who | What they did | Licence of their work |
 |---|---|---|
 | [Miloslav Voloskov (textpain)](https://github.com/textpain/) | Core programming | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
-| [Floydimus](https://www.prismo.net/) | Original idea, this page and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+| [Floydimus](https://butwhy.wtf/) | Original idea, this page and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 
 ### Built with
 
@@ -167,14 +167,14 @@ P.S. To see how digital consumption shapes us, watch [The Social Dilemma](https:
 
 [![Licence: AGPL-3.0](https://img.shields.io/badge/Licence-AGPL--3.0-9BF6FF)](https://www.gnu.org/licenses/agpl-3.0.html)
 
-Copyright (C) 2021 to 2026 [Miloslav Voloskov (textpain)](https://github.com/textpain/) and [Floydimus](https://www.prismo.net/).
+Copyright (C) 2021 to 2026 [Miloslav Voloskov (textpain)](https://github.com/textpain/) and [Floydimus](https://butwhy.wtf/).
 
 **You can** use, study, change, share and sell Hazmat.
 
 **You must**, if you share it or host a modified version for others:
 
 - offer the full source under the same licence
-- keep the credit to Miloslav Voloskov (textpain) and Floydimus in the code and the app
+- keep the credit to Miloslav Voloskov (textpain) and [Floydimus](https://butwhy.wtf/) in the code and the app
 - say what you changed
 
 **Third-party parts** keep their own licences, listed under [Credits](#credits).
